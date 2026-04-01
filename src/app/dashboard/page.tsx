@@ -73,7 +73,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: { 
             <Link href="/">
                <Button variant="outline">Back to Recorder</Button>
             </Link>
-            <UserButton afterSignOutUrl="/" />
+            <UserButton />
         </div>
       </header>
       <div className="flex-1 bg-white p-6 rounded-xl shadow-sm border space-y-4">
